@@ -1,7 +1,5 @@
 # Akeeeh
 
-计算机视觉 · Flutter
-
 | 项目 | 简介 |
 | --- | --- |
 | [AI 护牙精灵](https://github.com/Akeeeh/ai-tooth-protection-elf) | Flutter 与 HTML 口腔护理演示，包含 3D 牙齿、刷牙计时、档案与 PDF 报告 |
